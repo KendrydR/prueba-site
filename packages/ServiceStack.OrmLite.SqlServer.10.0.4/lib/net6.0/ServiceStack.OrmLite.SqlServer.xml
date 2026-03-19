@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>ServiceStack.OrmLite.SqlServer</name>
+    </assembly>
+    <members>
+        <member name="M:ServiceStack.OrmLite.SqlServerConfiguration.UseSqlServer(ServiceStack.OrmLite.OrmLiteConfigOptions,System.String,System.Action{ServiceStack.OrmLite.SqlServer.SqlServer2022OrmLiteDialectProvider})">
+            <summary>
+            Configure to use the latest version of SQL Server
+            </summary>
+        </member>
+        <member name="M:ServiceStack.OrmLite.SqlServerConfiguration.UseSqlServer``1(ServiceStack.OrmLite.OrmLiteConfigOptions,System.String,System.Action{``0})">
+            <summary>
+            Configure to use the latest version of SQL Server
+            </summary>
+        </member>
+        <member name="M:ServiceStack.OrmLite.SqlServerConfiguration.AddSqlServer(ServiceStack.OrmLite.OrmLiteConfigurationBuilder,System.String,System.String,System.Action{ServiceStack.OrmLite.SqlServer.SqlServer2022OrmLiteDialectProvider})">
+            <summary>
+            Add a connection to the latest version of SQL Server
+            </summary>
+        </member>
+    </members>
+</doc>

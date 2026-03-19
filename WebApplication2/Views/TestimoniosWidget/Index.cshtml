@@ -1,0 +1,70 @@
+@model List<WebApplication2.Widgets.TestimonioModel>
+
+<div class="testimonios-widget">
+    <div class="testimonios-container">
+        @foreach (var testimonio in Model)
+        {
+            <div class="testimonio-card">
+                <div class="testimonio-texto">
+                    <p>"@Html.Raw(testimonio.Texto)"</p>
+                </div>
+                <div class="testimonio-autor">
+                    <strong>@testimonio.Autor</strong>
+                    <span class="testimonio-cargo">@testimonio.Cargo</span>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<style>
+    .testimonios-widget {
+        padding: 20px;
+        background: #f9f9f9;
+        border-radius: 8px;
+    }
+
+    .testimonios-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
+
+    .testimonio-card {
+        background: white;
+        padding: 20px;
+        border-radius: 6px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s;
+    }
+
+    .testimonio-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .testimonio-texto {
+        font-style: italic;
+        color: #555;
+        margin-bottom: 15px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .testimonio-autor {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .testimonio-autor strong {
+        color: #333;
+        font-size: 15px;
+    }
+
+    .testimonio-cargo {
+        color: #999;
+        font-size: 12px;
+        text-transform: uppercase;
+    }
+</style>
